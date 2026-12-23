@@ -12,10 +12,12 @@ After installation the launcher can start a verified local copy when GitHub is u
 
 ## Playing with friends
 
-CPU matches work offline. For a LAN match, both players need access to the same LAN host and separate Discord accounts.
+CPU matches work offline. For a LAN match, both players need separate Discord accounts and either a shared home network or the same private Radmin VPN network.
+
+**Using Radmin VPN?** Start Radmin on both PCs and check that you can see each other. Share your Radmin address privately with the host so they can allow your PC. Open the launcher and update to Alpha 2 or later. If you previously used a home LAN invite, sign out in Settings and ask for a new VPN invite.
 
 1. Ask the host for a private LAN invite. Only accept an invite from a host you trust.
-2. Copy the invite, open **Settings**, select **Paste LAN invite** and confirm the host.
+2. Copy the full invite, open **Settings**, select **Paste LAN invite** and confirm the host. For Radmin, compare the displayed address with the host's Radmin address.
 3. Choose **Sign in with Discord** and then **LAN Fight**. Use the room code from your host.
 
 This download contains the player client only. GitHub distributes updates. Match hosting is separate. Keep invitations and room codes private.
