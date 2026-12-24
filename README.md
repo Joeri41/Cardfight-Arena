@@ -1,14 +1,16 @@
 # Cardfight Arena
 
-**Windows x64 · Alpha 5** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
+**Windows x64 · Alpha 6** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
 
 ## [Download the launcher for Windows](https://github.com/Joeri41/Cardfight-Arena/releases/latest/download/Cardfight-Arena-Launcher.exe)
 
 1. Save **Cardfight-Arena-Launcher.exe** somewhere convenient. It requires Windows 10 or 11 with .NET Framework 4.8.
-2. Select **Browse…** to choose an empty folder, then **Install**. The first download is about 278 MB. Keep 2 GB free for installation and updates.
+2. Select **Browse…** to choose a drive or folder, or paste a local path. For a drive or a folder with other files, review the suggested **Cardfight Arena** subfolder. Select **Install** once the destination looks right. The first download is about 278 MB. Keep 2 GB free for installation and updates.
 3. Press **Play**. Open the same launcher next time to check for updates automatically. Choose **Open folder** to locate the game files.
 
-Already installed? Close the game and reopen the launcher to update. The update includes the online connection settings, even if you previously joined the private test. No manual patch is needed.
+**Already installed?** Close the game and reopen your launcher to update the game. Online connection settings are included. Download the new launcher once to get the **Change folder** button.
+
+To switch folders, select **Change folder** next to **Open folder**, then **Browse…** and **Install**. The launcher reuses verified files and remembers the new path after the installation succeeds. Your original copy stays in place. Select **Cancel** to keep using your current location.
 
 The launcher checks the signature of each release and downloads only missing or changed packages. It can start a verified local copy if GitHub is unavailable. No GitHub account is required.
 
