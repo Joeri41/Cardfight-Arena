@@ -1,6 +1,6 @@
 # Cardfight Arena
 
-**Windows x64 · Alpha 4** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
+**Windows x64 · Alpha 5** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
 
 ## [Download the launcher for Windows](https://github.com/Joeri41/Cardfight-Arena/releases/latest/download/Cardfight-Arena-Launcher.exe)
 
@@ -19,6 +19,8 @@ The launcher checks the signature of each release and downloads only missing or 
 3. Return to the game, choose a deck and select **Online Game**. Matchmaking starts when you join the queue. To play with a friend, both of you can join at the same time. Anyone in the queue can be matched with you.
 
 Use the same Discord account to keep your online collection, coins and match record. A completed online match awards 100 coins for a win or 50 for a loss. Winning on your declared Final Turn earns another 500 coins. Forfeiting earns no coins.
+
+While you are signed in, the game periodically updates your online status and refreshes your coin balance. Playing is free. Voluntary support grants no in-game benefits.
 
 ## Play offline
 
