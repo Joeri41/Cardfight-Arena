@@ -24,6 +24,14 @@ To switch folders, select **Change folder** next to **Open folder**, then **Brow
 
 The launcher checks the signature of each release and downloads only missing or changed packages. It can start a verified local copy if GitHub is unavailable. No GitHub account is required.
 
+## Choose who goes first
+
+Every CPU and online fight opens with **Rock, Paper, Scissors**. Both signs are revealed together. If you tie, pick again. The winner selects **Go first** to ride first or **Go second** to get the first attack. You draw your starting hand after turn order is set.
+
+Online, each player has **30 seconds total** for all rounds and the turn order choice. Your clock runs only while you choose. A tie or reconnect keeps the time you have left. If your time runs out, you lose. Neither player earns coins if the fight ends before the opening hands are dealt. The regular match clock starts fresh at the mulligan.
+
+Take as long as you like against the CPU.
+
 ## Choose your AUTO order
 
 When several of your abilities trigger together, the **AUTO order** panel lets you pick which effect to resolve next. Hover over a choice to inspect its card. If an effect has an optional cost, you decide whether to pay after you select it. You can use resources gained from the previous effect.
