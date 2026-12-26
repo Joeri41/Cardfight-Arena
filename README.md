@@ -1,6 +1,8 @@
 # Cardfight Arena
 
-**Windows x64 · Alpha 8** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
+**Windows x64 · Alpha 8.1** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
+
+**Online play requires the latest release.** From Alpha 7 or 8, select **Update now** in the main menu or run your existing launcher. The [Alpha 8.1 hotfix](https://github.com/Joeri41/Cardfight-Arena/releases/tag/v0.1.1-alpha.8) may appear as **v0.1.1-alpha.8** in older clients. You can still play CPU battles and edit decks offline without updating.
 
 [Read the Alpha 8 changelog](https://github.com/Joeri41/Cardfight-Arena/releases/tag/v0.1.0-alpha.8) for AUTO timing fixes and card previews, including Unite Attacker, Fianna and Rias.
 
@@ -10,11 +12,11 @@
 2. Select **Browse…** to choose a drive or folder, or paste a local path. For a drive or a folder with other files, review the suggested **Cardfight Arena** subfolder. Select **Install** once the destination looks right. The first download is about 285 MB. Keep 2 GB free for installation and updates.
 3. Press **Play**. Open the same launcher next time to check for updates automatically. Choose **Open folder** to locate the game files.
 
-**Coming from Alpha 6 or earlier?** Close the game and open your existing launcher once to install Alpha 8. Online connection settings are included.
+**Coming from Alpha 6 or earlier?** Close the game and open your existing launcher once to install the latest release. Online connection settings are included.
 
 Starting with Alpha 7, Arena checks for signed updates even when you open the game directly. If a newer version is available, the main menu shows **Update available**. Choose **Update now** to close Arena and let the included launcher update that installation. Select **Play** when it finishes.
 
-Choose **Later** to keep playing. The update button stays at the top of the main menu. You can hide it with **×** and use **Check for updates** to check again. Updates never interrupt matches. If the included launcher is missing or damaged, Arena offers to open the official release page.
+Choose **Later** or **Not now** to keep playing offline. Starting in Alpha 8.1, a new version check lets an active duel finish before you update. Players still in the queue should update and search again. If the included launcher is missing or damaged, Arena offers to open the official release page.
 
 To switch folders, select **Change folder** next to **Open folder**, then **Browse…** and **Install**. The launcher reuses verified files and remembers the new path after the installation succeeds. Your original copy stays in place. Select **Cancel** to keep using your current location.
 
