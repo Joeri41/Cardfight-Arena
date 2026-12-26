@@ -1,10 +1,12 @@
 # Cardfight Arena
 
-**Windows x64 · Alpha 8.1** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
+**Windows x64 · Beta** &nbsp; / &nbsp; A fan-made card battle simulator with public matchmaking, deck building and CPU battles.
 
-**Online play requires the latest release.** From Alpha 7 or 8, select **Update now** in the main menu or run your existing launcher. The [Alpha 8.1 hotfix](https://github.com/Joeri41/Cardfight-Arena/releases/tag/v0.1.1-alpha.8) may appear as **v0.1.1-alpha.8** in older clients. You can still play CPU battles and edit decks offline without updating.
+**Online play requires the latest release.** Select **Update now** in the main menu or run your existing launcher. Older launchers can install Beta even if the launcher itself still shows an Alpha badge. You can still play CPU battles and edit decks offline without updating.
 
-[Read the Alpha 8 changelog](https://github.com/Joeri41/Cardfight-Arena/releases/tag/v0.1.0-alpha.8) for AUTO timing fixes and card previews, including Unite Attacker, Fianna and Rias.
+**Amon’s Leader, Astaroth** and **Demon World Marquis, Amon** are in **Shop → SPECIAL → LP01 · Legion Revival**. Amon from BT03 also works. To craft a card, press **I** in the Card Library. Astaroth costs 24 shards and Amon costs 60.
+
+Four SPECIAL packs open up 218 more cards. All 79 Classic Legion pairs are now obtainable. [See the latest changelog](https://github.com/Joeri41/Cardfight-Arena/releases/latest).
 
 ## [Download the launcher for Windows](https://github.com/Joeri41/Cardfight-Arena/releases/latest/download/Cardfight-Arena-Launcher.exe)
 
